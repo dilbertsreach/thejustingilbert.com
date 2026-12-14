@@ -38,8 +38,11 @@ nav .wrap{display:flex;gap:24px;align-items:center;height:64px;overflow-x:auto;w
 nav b{color:#fff;font-weight:800;margin-right:auto;letter-spacing:-.01em}
 nav a{color:#b9c6e4;text-decoration:none;font-weight:500}
 nav a:hover,nav a:focus-visible{color:#fff}
+nav b,nav a{flex:none}
+nav .cta{display:none;background:var(--blue);color:#fff;padding:8px 14px;border-radius:10px;font-weight:700}
+@media(max-width:760px){nav a{display:none}nav .cta{display:inline-block}}
 </style>
-<nav><div class="wrap"><b>Justin Gilbert</b><a href="#experience">Experience</a><a href="#results">Results</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#references">References</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b>Justin Gilbert</b><a href="#experience">Experience</a><a href="#results">Results</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#references">References</a><a href="#contact">Contact</a><a class="cta" href="https://www.linkedin.com/in/thejustingilbert/">Connect</a></div></nav>
 
 <style>
 .hero{background:radial-gradient(1000px 500px at 85% 10%,rgba(47,107,255,.45),transparent 60%),radial-gradient(700px 400px at 0% 100%,rgba(94,200,255,.18),transparent 60%),var(--navy);color:#fff;padding:96px 0 0;overflow:hidden}
